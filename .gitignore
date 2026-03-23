@@ -1,0 +1,29 @@
+# Python environment
+.venv/                                                                                                                                                                     
+ __pycache__/    
+*.py[cod]
+ *.egg-info/
+                                                                                                                                                                             
+# Large data files (add to Git LFS instead, or document where to download)                                                                                                 
+data/data (cleaned)/*.parquet                                                                                                                                              
+data/data (original)/SBA_loan_data.xlsx                                                                                                                                    
+data/zip_data_raw/zillow_zhvi_zip.csv
+data/zip_data_raw/zip_features_panel.parquet                                                                                                                               
+                                                                                                                                                                             
+# Model cache (large, reproducible by re-running scripts)                                                                                                                  
+results*/model_cache/                                                                                                                                                      
+loss distribution/results*/losses_*.npy                                                                                                                                    
+                                                                                                                                                                             
+# LaTeX build artefacts
+Report/*.aux                                                                                                                                                               
+Report/*.log                                                                                                                                                             
+Report/*.blg                                                                                                                                                               
+Report/*.toc
+Report/*.out                                                                                                                                                               
+Report/*.bbl                                                                                                                                                             
+
+# macOS
+.DS_Store
+
+Report/
+compile_model_results.py

@@ -1,0 +1,50 @@
+rank,feature,label,importance,importance_pct
+1,zhvi_yoy,zhvi_yoy,1662,11.08
+2,months_elapsed,Months Elapsed at Observation,1530,10.2
+3,term_years,Term (years),1095,7.3
+4,zhvi,zhvi,1048,6.986666666666666
+5,baa_10y_spread,baa_10y_spread,888,5.92
+6,national_unemployment,national_unemployment,697,4.6466666666666665
+7,log_gross_approval,Log Gross Approval ($),625,4.166666666666667
+8,log_third_party,Log Third-Party Lender Amount,543,3.62
+9,term_x_log_approval,Term × Log Approval (interaction),445,2.966666666666667
+10,acs_unemployment_rate,acs_unemployment_rate,412,2.7466666666666666
+11,real_gdp,real_gdp,386,2.5733333333333333
+12,acs_vacancy_rate,acs_vacancy_rate,354,2.36
+13,irs_business_inc,irs_business_inc,352,2.3466666666666667
+14,acs_poverty_rate,acs_poverty_rate,348,2.32
+15,acs_total_pop,acs_total_pop,342,2.28
+16,approval_month,Approval Month,320,2.1333333333333333
+17,irs_wages,irs_wages,306,2.04
+18,cre_growth_yoy,cre_growth_yoy,286,1.9066666666666667
+19,approval_year,Approval Year,279,1.86
+20,t,Time Index (DTHM period),279,1.86
+21,irs_n_wage_returns,irs_n_wage_returns,274,1.8266666666666667
+22,acs_median_hh_income,acs_median_hh_income,270,1.8
+23,irs_total_agi,irs_total_agi,262,1.7466666666666666
+24,gdp_growth_yoy,gdp_growth_yoy,262,1.7466666666666666
+25,irs_num_returns,irs_num_returns,253,1.6866666666666668
+26,irs_avg_agi,irs_avg_agi,245,1.6333333333333333
+27,acs_bachelors_rate,acs_bachelors_rate,242,1.6133333333333333
+28,terminmonths,Term (months),229,1.5266666666666666
+29,cre_price_index,cre_price_index,220,1.4666666666666666
+30,is_alp,Delivery: ALP,83,0.5533333333333333
+31,prime_rate,prime_rate,73,0.4866666666666667
+32,approval_quarter_num,Approval Quarter,62,0.41333333333333333
+33,naics_is_hospitality,Industry: Hospitality (NAICS 72),59,0.3933333333333333
+34,third_party_ratio,Third-Party Lender Ratio,56,0.37333333333333335
+35,naics_is_healthcare,Industry: Healthcare (NAICS 62),46,0.30666666666666664
+36,naics_is_retail,Industry: Retail (NAICS 44/45),46,0.30666666666666664
+37,is_pclp,Delivery: PCLP,37,0.24666666666666667
+38,is_individual,Borrower: Individual Proprietor,34,0.22666666666666666
+39,is_corporation,Borrower: Corporation,18,0.12
+40,is_partnership,Borrower: Partnership,11,0.07333333333333333
+41,loan_size_quantile,Loan Size Quartile (0–3),9,0.06
+42,has_third_party,Has Third-Party Lender,4,0.02666666666666667
+43,crisis_vintage,Crisis-Vintage Loan (2008–10),3,0.02
+44,is_q4_approval,Q4 Approval,3,0.02
+45,state_mismatch,Borrower/Project State Mismatch,2,0.013333333333333334
+46,term_is_multiple_12,Term Is Round (×12 months),0,0.0
+47,is_refi,Refinance Loan,0,0.0
+48,covid_vintage,COVID-Vintage Loan (2020–21),0,0.0
+49,crisis_x_hospitality,Crisis × Hospitality (interaction),0,0.0

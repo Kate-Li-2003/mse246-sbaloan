@@ -1,0 +1,5 @@
+base_model,weight,direction
+XGBoost,2.336811854658057,trusts
+LightGBM,2.267445122240981,trusts
+Logit,0.06402257309802745,trusts
+RF,-0.011519273496815106,down-weights

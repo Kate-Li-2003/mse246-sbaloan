@@ -1,0 +1,29 @@
+rank,feature,label,importance,importance_pct
+1,log_gross_approval,Log Gross Approval ($),1405,17.523073085557495
+2,term_years,Term (years),1330,16.587677725118482
+3,months_elapsed,Months Elapsed at Observation,1009,12.584185582439511
+4,term_x_log_approval,Term × Log Approval (interaction),942,11.748565727113993
+5,approval_month,Approval Month,932,11.623846345722125
+6,log_third_party,Log Third-Party Lender Amount,536,6.684958842604141
+7,approval_year,Approval Year,398,4.963831379396358
+8,terminmonths,Term (months),286,3.5669743078074334
+9,t,Time Index (DTHM period),246,3.06809678223996
+10,naics_is_retail,Industry: Retail (NAICS 44/45),135,1.683711648790222
+11,is_alp,Delivery: ALP,124,1.546520329259167
+12,naics_is_healthcare,Industry: Healthcare (NAICS 62),121,1.5091045148416065
+13,approval_quarter_num,Approval Quarter,110,1.3719131953105512
+14,third_party_ratio,Third-Party Lender Ratio,96,1.1973060613619357
+15,is_corporation,Borrower: Corporation,71,0.8855076078822649
+16,is_pclp,Delivery: PCLP,68,0.8480917934647044
+17,is_individual,Borrower: Individual Proprietor,53,0.6610127213769019
+18,loan_size_quantile,Loan Size Quartile (0–3),51,0.6360688450985283
+19,naics_is_hospitality,Industry: Hospitality (NAICS 72),46,0.5737091544025942
+20,is_partnership,Borrower: Partnership,36,0.44898977301072585
+21,is_q4_approval,Q4 Approval,7,0.08730356697430781
+22,crisis_vintage,Crisis-Vintage Loan (2008–10),6,0.07483162883512098
+23,term_is_multiple_12,Term Is Round (×12 months),5,0.062359690695934146
+24,has_third_party,Has Third-Party Lender,4,0.049887752556747315
+25,crisis_x_hospitality,Crisis × Hospitality (interaction),1,0.012471938139186829
+26,covid_vintage,COVID-Vintage Loan (2020–21),0,0.0
+27,is_refi,Refinance Loan,0,0.0
+28,state_mismatch,Borrower/Project State Mismatch,0,0.0

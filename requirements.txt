@@ -1,0 +1,12 @@
+numpy>=1.21
+pandas>=1.3
+scipy>=1.7
+scikit-learn>=1.0
+lightgbm>=3.3
+xgboost>=1.7
+lifelines>=0.27
+matplotlib>=3.4
+joblib>=1.1
+pandas-datareader>=0.10
+# Optional but recommended on macOS for lightgbm:
+# libomp (brew install libomp)

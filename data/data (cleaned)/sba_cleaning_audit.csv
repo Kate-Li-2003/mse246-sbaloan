@@ -1,0 +1,7 @@
+step,before_n,after_n,dropped,pct_dropped,note
+drop_cancld,147423,127643,19780,13.42%,Remove cancelled loans
+drop_nonpositive_term,127643,127642,1,0.00%,Drop term <= 0; keep missing
+filter_approval_date_range,127642,127642,0,0.00%,"Keep approvals in [1990, 2024]"
+drop_chargeoff_before_approval,127642,127642,0,0.00%,Drop defaults where ChargeOffDate < ApprovalDate
+drop_bad_loss_severity,127642,127585,57,0.04%,"Drop defaults with severity outside [0, 1.05]"
+drop_zero_duration,127585,127585,0,0.00%,Drop loans with missing or zero observation duration
